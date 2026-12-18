@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Gokulnath 👋
 
-<!--
-**Gokulnath061297/Gokulnath061297** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring Data Analyst** based in Coimbatore, India, turning raw data into clear business insights.
 
-Here are some ideas to get you started:
+### 🛠️ Tech stack
+**SQL** (MySQL, PostgreSQL) · **Python** (pandas, NumPy, seaborn) · **Power BI** (DAX, Power Query) · **Excel** · **Git**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📂 Featured projects
+- 📊 [Data Analyst Portfolio](https://github.com/Gokulnath061297/data-analyst-portfolio): all my analytics projects in one place
+- 🧩 [LeetCode SQL Solutions](https://github.com/Gokulnath061297/leetcode-sql-solutions): clean, commented SQL solutions
+
+### 🌱 Currently
+- Solving SQL problems daily on LeetCode
+- Building an end-to-end Sales Analysis project (SQL → Power BI)
+
+### 📫 Connect with me
+www.linkedin.com/in/gokulnath-g-59a244242 · gokulnathganesan1997@gmail.com
